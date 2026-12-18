@@ -1,0 +1,22 @@
+#build outputs
+out/
+build/
+CMakeBuild/
+
+#vs folders
+.vs/
+
+#binaries
+*.exe
+*.obj
+*.0
+*.pbd
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# OS junk
+Thumbs.db
